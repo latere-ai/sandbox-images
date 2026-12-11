@@ -5,7 +5,9 @@ work in them, one section per release.
 
 ## Unreleased
 
-- Built with Go 1.27.4, which fixes GO-2026-6859.
+- Built with Go 1.27.5, which fixes GO-2026-7037, GO-2026-7038, GO-2026-7039,
+  GO-2026-7049, GO-2026-7051, and GO-2026-7052. The base image installs Go
+  1.27.5.
 
 ## v0.0.25 - 2026-10-21
 
